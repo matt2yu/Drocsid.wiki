@@ -62,12 +62,12 @@
 |      id     |  integer  | not null, primary key |
 |     body    |   string  |        not null       |
 |  author_id  |  boolean  |   not null, indexed   |
-| messageable | integer   | not null, indexed     |
-| messageable type | integer   | not null, indexed     |
+| messageable_id | integer   | not null, indexed     |
+| messageable type | integer   | not null        |
 |  created_at |  datetime |        not null       |
 |  updated_at |  datetime |        not null       |
 * index on `author_id`
-* index on `messageable`
-* validates presence of `body`, `author_id`, and `messageable`
-* belongs_to user (author_id)
-* belongs_to channel or direct_message (messageable)
+* index on `messageable_id`
+* validates presence of `body`, `author_id`, `messageable_id`, and `messageable_type`
+* belongs_to `user` (author_id)
+* belongs_to `channel` or `direct_message` (`messageable_id, polymorphic: true`)
