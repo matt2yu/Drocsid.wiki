@@ -48,3 +48,9 @@
 |  `server_id  `|   integer| not null, indexed, foreign key |
 |  `created_at `|  datetime |            not null            |
 |  `updated_at `|  datetime |            not null            |
+* index on name
+* index on owner_id
+* index on server_id
+* belongs_to user (owner_id)
+* belongs_to server (server_id)
+* has_many messages
