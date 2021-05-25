@@ -59,13 +59,13 @@
 ## `messages`
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
-|      id     |  integer  | not null, primary key |
-|     body    |   string  |        not null       |
-|  author_id  |  boolean  |   not null, indexed   |
-| messageable_id | integer   | not null, indexed     |
-| messageable type | integer   | not null        |
-|  created_at |  datetime |        not null       |
-|  updated_at |  datetime |        not null       |
+|      `id     `|  integer  | not null, primary key |
+|     `body    `|   string  |        not null       |
+|  `author_id `|  boolean  |   not null, indexed   |
+| `messageable_id` | integer   | not null, indexed     |
+| `messageable_type` | integer   | not null        |
+|  `created_at `|  datetime |        not null       |
+| `updated_at` |  datetime |        not null       |
 * index on `author_id`
 * index on `messageable_id`
 * validates presence of `body`, `author_id`, `messageable_id`, and `messageable_type`
@@ -82,12 +82,12 @@
 ## `memberships`
 |  column name | data type |        details        |
 |:------------:|:---------:|:---------------------:|
-|      id      |  integer  | not null, primary key |
-| user_id      | integer   | not null, indexed, unique     |
-| joinable_id  | integer   | not null, indexed, unique     |
-| joinable_type | string    | not null, indexed, unique              |
-|  created_at  |  datetime |        not null       |
-|  updated_at  |  datetime |        not null       |
+|      `id`      |  integer  | not null, primary key |
+| `user_id`      | integer   | not null, indexed, unique     |
+| `joinable_id ` | integer   | not null, indexed, unique     |
+| `joinable_type` | string    | not null, indexed, unique              |
+|  `created_at`  |  datetime |        not null       |
+|  `updated_at`  |  datetime |        not null       |
 * Join table between users & servers/direct messages (`joinable_id & joinable_type`)
 * index on `user_id`
 * index on `joinable_id`
