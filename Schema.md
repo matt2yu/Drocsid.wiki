@@ -28,5 +28,9 @@
 |    `owner_id    `|   string  | not null, indexed, foreign key |
 |   `created_at   `|   string  |        not null       |
 |   `updated_at   `|   string  |        not null       |
-* index on owner_id
-* 
+* `owner_id` references `users`
+* index on `owner_id`
+* index on `name, unique: true`
+* has_many channels
+* has_many members
+
