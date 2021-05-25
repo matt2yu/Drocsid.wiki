@@ -10,6 +10,9 @@
 | `profile_pic_url `|   string  |              allow null              |
 |    `created_at   `|  datetime |               not null               |
 |    `updated_at   `|  datetime |               not null               |
-* index on email, unique: true 
-* index on username, unique: true, limit: 16
-* index on session_token, unique: true 
+* index on `email, unique: true `
+* index on `username, unique: true, limit: 16`
+* index on `session_token, unique: true `
+* validates presence of `email`, `username`, and `session_token`
+* validates uniqueness of `email`, `session_token`, and `username`
+* validates a minimum length of 8 characters and alows nil for `password`
