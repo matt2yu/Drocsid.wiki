@@ -92,8 +92,8 @@
 * index on `user_id`
 * index on `joinable_id`
 * index on `joinable_type`
-* validates presence of 'user_id', 'joinable_id', and 'joinable_type'
-* validates uniqueness of 'user_id', 'joinable_id', and 'joinable_type'
+* validates presence of `user_id`, `joinable_id`, and `joinable_type`
+* validates uniqueness of `user_id`, `joinable_id`, and `joinable_type`
 * `belongs_to` user (user_id)
 * `belongs_to` server
 * user `has_many` memberships
