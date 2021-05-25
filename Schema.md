@@ -32,6 +32,6 @@
 * index on `owner_id`
 * index on `name, unique: true`
 * has_many `channels`
-* has many memberships, as: joinable, dependent: destroy
+* has many `memberships, as: joinable, dependent: destroy`
 * has_many `members, through memberships`
 
