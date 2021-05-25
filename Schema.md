@@ -10,6 +10,7 @@
 | `profile_pic_url `|   string  |              allow null              |
 |    `created_at   `|  datetime |               not null               |
 |    `updated_at   `|  datetime |               not null               |
+
 * index on `email, unique: true `
 * index on `username, unique: true, limit: 16`
 * index on `session_token, unique: true `
@@ -19,7 +20,8 @@
 * has_many owned_servers
 * has_many channels through owned_servers
 * has_many messages, dependent: destroy
-## `Servers`
+
+## `servers`
 |   column name  | data type |        details        |
 |:--------------:|:---------:|:---------------------:|
 |       `id`       |  integer  | not null, primary key |
@@ -28,10 +30,11 @@
 |    `owner_id    `|   string  | not null, indexed, foreign key |
 |   `created_at   `|   string  |        not null       |
 |   `updated_at   `|   string  |        not null       |
+
 * `owner_id` references `users`
 * index on `owner_id`
 * index on `name, unique: true`
 * has_many `channels`
 * has many `memberships, as: joinable, dependent: destroy`
 * has_many `members, through memberships`
-
+## `servers`
