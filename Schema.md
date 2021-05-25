@@ -16,3 +16,15 @@
 * validates presence of `email`, `username`, and `session_token`
 * validates uniqueness of `email`, `session_token`, and `username`
 * validates a minimum length of 8 characters and alows nil for `password`
+* has_many owned_servers
+* has_many channels through owned_servers
+* has_many messages, dependent: destroy
+## `Servers`
+|   column name  | data type |        details        |
+|:--------------:|:---------:|:---------------------:|
+|       id       |  integer  | not null, primary key |
+|      name      |   string  |   not null, indexed   |
+| server_pic_url |   string  |        default        |
+|    owner_id    |   string  | not null, foreign key |
+|   created_at   |   string  |        not null       |
+|   updated_at   |   string  |        not null       |
