@@ -85,11 +85,16 @@
 |      id      |  integer  | not null, primary key |
 | user_id      | integer   | not null, indexed, unique     |
 | joinable_id  | integer   | not null, indexed, unique     |
-| joiable_type | string    | not null, unique              |
+| joinable_type | string    | not null, indexed, unique              |
 |  created_at  |  datetime |        not null       |
 |  updated_at  |  datetime |        not null       |
 * Join table between users & servers/direct messages (`joinable_id & joinable_type`)
-* index on `user_id, presence: true, unique: true`
-* index on `joinable_id, presence: true, unique: true`
-* index on `joinable_type, presence: true, unique: true`
-* validates presence o
+* index on `user_id`
+* index on `joinable_id`
+* index on `joinable_type`
+* validates presence of 'user_id', 'joinable_id', and 'joinable_type'
+* validates uniqueness of 'user_id', 'joinable_id', and 'joinable_type'
+* `belongs_to` user (user_id)
+* `belongs_to` server
+* user `has_many` memberships
+* direct_message `has_many` members
