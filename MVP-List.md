@@ -20,10 +20,16 @@ _Drocsid is a clone of Discord - a voice, video and text communication service u
 * Servers display all their channels and will have a minimum of one text channel.
 * Users will see be displayed the 'general' text channel when entering a server.
 * Users who have an admin role can create, update, and delete existing channels.
-
 ### 5. Messages
+* Users can send messages in a text channel via 'enter' key
+* Users can delete or edit their previous messages
+* Text channels will update and render new messages in channel in real time
 ### 6. Direct Messages 
+* Users will have access to their direct messages via a home envelope icon 
+* Users can send private messages to other users
+* Users can send private messages in a group chat room
+* Users can access their direct messages via clicking a server member's icon 
 ### 7. Production README (0.5 days)
 
 ## Bonus Features
-voice channels, voice + video channels, profile pictures, send gifs/emojis/stickers, server invitation link, mention other users or roles, create and assign roles outside of admin and member, mutual friends and servers same as Discord, add/remove/block an existing user
+voice channels, voice + video channels, profile pictures, send gifs/emojis/stickers, server invitation link, mention other users or roles, create and assign roles outside of admin and member, mutual friends and servers same as Discord, add/remove/block an existing user, pin messages, (more to come...)
