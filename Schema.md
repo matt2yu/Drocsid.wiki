@@ -34,10 +34,10 @@
 * `owner_id` references `users`
 * index on `owner_id`
 * index on `name, unique: true`
-* validates presence of name and owner_id
-* has_many `channels`
-* has many `memberships, as: joinable, dependent: destroy`
-* has_many `members, through memberships`
+* validates presence of `name` and `owner_id`
+* `has_many` channels
+* `has many` memberships, as: joinable, dependent: destroy
+* `has_many` members, through memberships
 
 ## `channels`
 | column name | data type |             details            |
