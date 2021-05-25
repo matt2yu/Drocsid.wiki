@@ -79,3 +79,17 @@
 |  `updated_at `|  datetime |        not null       |
 * `has_many` members (users)
 * `has_many` messages
+## `memberships`
+|  column name | data type |        details        |
+|:------------:|:---------:|:---------------------:|
+|      id      |  integer  | not null, primary key |
+| user_id      | integer   | not null, indexed, unique     |
+| joinable_id  | integer   | not null, indexed, unique     |
+| joiable_type | string    | not null, unique              |
+|  created_at  |  datetime |        not null       |
+|  updated_at  |  datetime |        not null       |
+* Join table between users & servers/direct messages (`joinable_id & joinable_type`)
+* index on `user_id`
+* index on `joinable_id`
+* index on `[user_id, joinable_id, joinable_type], unique: true`
+* validates presence of 
