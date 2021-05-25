@@ -17,9 +17,9 @@
 * validates presence of `email`, `username`, and `session_token`
 * validates uniqueness of `email`, `session_token`, and `username`
 * validates a minimum length of 8 characters and allows nil for `password`
-* has_many `owned_servers`
-* has_many `channels` through owned_servers
-* has_many messages, dependent: destroy
+* h`as_many` owned_servers
+* `has_many `channels through owned_servers
+* `has_many` messages, dependent: destroy
 
 ## `servers`
 |   column name  | data type |        details        |
