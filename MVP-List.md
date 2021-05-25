@@ -3,7 +3,7 @@ _Drocsid is a clone of Discord, a voice, video and text communication service us
 ## MVP List
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. Splash/User Authentication (1 day)
-* Users can create, 
+* 
 ### 3. Servers
 * Users can create and destroy servers
 * Users can join, leave, and invite other users to a server
