@@ -31,6 +31,6 @@
 * `owner_id` references `users`
 * index on `owner_id`
 * index on `name, unique: true`
-* has_many channels
-* has_many members
+* has_many `channels`
+* has_many `members`
 
