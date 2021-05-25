@@ -9,3 +9,6 @@ _Drocsid is a clone of Discord, a voice, video and text communication service us
 ### 5. Messages
 ### 6. Direct Messages 
 ### 7. Production README (0.5 days)
+
+## Bonus Features
+voice channels, profile pictures, send gifs/emojis/stickers, server invitation link, mention other users or roles, create and assign roles outside of admin and member, mutual friends and servers same as Discord, add/remove/block an existing user
