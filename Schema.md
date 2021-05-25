@@ -16,7 +16,7 @@
 * index on `session_token, unique: true `
 * validates presence of `email`, `username`, and `session_token`
 * validates uniqueness of `email`, `session_token`, and `username`
-* validates a minimum length of 8 characters and alows nil for `password`
+* validates a minimum length of 8 characters and allows nil for `password`
 * has_many owned_servers
 * has_many channels through owned_servers
 * has_many messages, dependent: destroy
@@ -53,8 +53,8 @@
 * index on `owner_id`
 * index on `server_id`
 * validates presence of `name`, `secret` `owner_id`, and `server_id`
-* belongs_to `user` (owner_id)
-* belongs_to `server`(server_id)
+* belongs_to `user` (`owner_id`)
+* belongs_to `server`(`server_id`)
 * has_many `messages`
 ## `messages`
 | column name | data type |        details        |
@@ -69,5 +69,5 @@
 * index on `author_id`
 * index on `messageable_id`
 * validates presence of `body`, `author_id`, `messageable_id`, and `messageable_type`
-* belongs_to `user` (author_id)
+* belongs_to `user` (`author_id`)
 * belongs_to `channel` or `direct_message` (`messageable_id, polymorphic: true`)
