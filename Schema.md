@@ -10,3 +10,6 @@
 | `profile_pic_url `|   string  |              allow null              |
 |    `created_at   `|  datetime |               not null               |
 |    `updated_at   `|  datetime |               not null               |
+* index on email, unique: true 
+* index on username, unique: true, limit: 16
+* index on session_token, unique: true 
