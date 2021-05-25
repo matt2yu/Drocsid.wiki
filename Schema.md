@@ -25,7 +25,7 @@
 |   column name  | data type |        details        |
 |:--------------:|:---------:|:---------------------:|
 |       `id`       |  integer  | not null, primary key |
-|      `name      `|   string  |   not null, indexed, unique   |
+|      `name      `|   string  |   not null, indexed|
 | `server_pic_url `|   string  |        default        |
 |    `owner_id    `|   integer| not null, indexed, foreign key |
 |   `created_at   `|   string  |        not null       |
@@ -34,6 +34,7 @@
 * `owner_id` references `users`
 * index on `owner_id`
 * index on `name, unique: true`
+* validates presence of name and owner_id
 * has_many `channels`
 * has many `memberships, as: joinable, dependent: destroy`
 * has_many `members, through memberships`
@@ -51,6 +52,7 @@
 * index on `name`
 * index on `owner_id`
 * index on `server_id`
+* validates presence of `name`, `secret` `owner_id`, and `server_id`
 * belongs_to `user` (owner_id)
 * belongs_to `server`(server_id)
 * has_many `messages`
