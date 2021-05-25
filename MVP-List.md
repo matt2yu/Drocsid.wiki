@@ -3,17 +3,24 @@ _Drocsid is a clone of Discord - a voice, video and text communication service u
 ## MVP List
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. Splash/User Authentication (1 day)
-* Landing page (root route url) will render differently for logged in versus logged out users.
+* Landing page (root route url) will render differently for logged in vs logged out users.
 * User can sign up to create a new account and login or logout of an existing account.
 * Users can upload a profile picture (optional)
 * Users can demo an existing account to login with full site functionality
 * Users attempting to sign up or login with invalid credentials will be displayed corresponding error messages and redirected back to the previous page
-* Users will not be able to access Drocsid's services without being logged in (or using the demo account).
+* Users will not be able to access Drocsid's services without being logged in or using the demo account.
 ### 3. Servers
-* Users can create and destroy servers
-* Users can join, leave, and invite other users to a server
-* 
+* Users can create servers.
+* Users can delete servers they created.
+* Users can join, leave, and invite other users to a server.
+* Member list feature is shown on server show page.
 ### 4. Channels
+* Channel routes will be nested through a server's.
+* Channels will save their respective message history with timestamps.
+* Servers display all their channels and will have a minimum of one text channel.
+* Users will see be displayed the 'general' text channel when entering a server.
+* Users who have an admin role can create, update, and delete existing channels.
+
 ### 5. Messages
 ### 6. Direct Messages 
 ### 7. Production README (0.5 days)
