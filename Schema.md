@@ -1,2 +1,2 @@
 # Postgres Database Schema
-## users
+## ``**users**``
