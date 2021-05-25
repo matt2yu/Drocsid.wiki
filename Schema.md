@@ -18,7 +18,7 @@
 * validates uniqueness of `email`, `session_token`, and `username`
 * validates a minimum length of 8 characters and allows nil for `password`
 * `has_many` owned_servers
-* `has_many `channels through owned_servers
+* `has_many` channels through owned_servers
 * `has_many` messages, dependent: destroy
 
 ## `servers`
@@ -91,5 +91,5 @@
 * Join table between users & servers/direct messages (`joinable_id & joinable_type`)
 * index on `user_id`
 * index on `joinable_id`
-* index on `[user_id, joinable_id, joinable_type], unique: true`
+* index on `user_id, joinable_id, joinable_type, unique: true`
 * validates presence of 
