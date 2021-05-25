@@ -37,4 +37,5 @@
 * has_many `channels`
 * has many `memberships, as: joinable, dependent: destroy`
 * has_many `members, through memberships`
+
 ## `servers`
