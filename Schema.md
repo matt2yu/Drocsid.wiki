@@ -38,4 +38,13 @@
 * has many `memberships, as: joinable, dependent: destroy`
 * has_many `members, through memberships`
 
-## `servers`
+## `channels`
+| column name | data type |             details            |
+|:-----------:|:---------:|:------------------------------:|
+|      `id     `|  integer  |      not null, primary key     |
+|     `name`    |   string  |        not null, indexed       |
+|    `secret`   |  boolean  |            not null            |
+| `owner_id    `| integer   | not null, indexed, foreign key |
+|  `server_id  `|   string  | not null, indexed, foreign key |
+|  `created_at `|  datetime |            not null            |
+|  `updated_at `|  datetime |            not null            |
