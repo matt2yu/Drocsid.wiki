@@ -7,6 +7,7 @@ _Drocsid is a clone of Discord - a voice, video and text communication service u
 * User can sign up to create a new account and login or logout of an existing account.
 * Users can upload a profile picture (optional)
 * Users can demo an existing account to login with full site functionality
+* Users attempting to sign up or login with invalid credentials will be displayed corresponding error messages and redirected back to the previous page
 * Users will not be able to access Drocsid's services without being logged in (or using the demo account).
 ### 3. Servers
 * Users can create and destroy servers
