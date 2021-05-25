@@ -27,7 +27,7 @@
 |       `id`       |  integer  | not null, primary key |
 |      `name      `|   string  |   not null, indexed, unique   |
 | `server_pic_url `|   string  |        default        |
-|    `owner_id    `|   string  | not null, indexed, foreign key |
+|    `owner_id    `|   integer| not null, indexed, foreign key |
 |   `created_at   `|   string  |        not null       |
 |   `updated_at   `|   string  |        not null       |
 
@@ -45,6 +45,6 @@
 |     `name`    |   string  |        not null, indexed       |
 |    `secret`   |  boolean  |            not null            |
 | `owner_id    `| integer   | not null, indexed, foreign key |
-|  `server_id  `|   string  | not null, indexed, foreign key |
+|  `server_id  `|   integer| not null, indexed, foreign key |
 |  `created_at `|  datetime |            not null            |
 |  `updated_at `|  datetime |            not null            |
