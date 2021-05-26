@@ -1,0 +1,70 @@
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        email: "matt2yu@gmail.com",
+        username: "yatt",
+        profilePicUrl: "https://bit.ly/34hrUiL"
+      },
+      2: {
+        id: 2,
+        email: "albyCPA@gmail.com",
+        username: "albyWRLD",
+        profilePicUrl: "https://bit.ly/2RMypY6"
+      },
+      3: {
+        id: 3,
+        email: "ignathio@gmail.com",
+        username: "yamagucci",
+        profilePicUrl: "https://bit.ly/2TiW2rI"
+      },
+      4: {
+        id: 4,
+        email: "jsung@gmail.com",
+        username: "json derulo",
+        profilePicUrl: "https://bit.ly/3uwYoQN"
+      }
+    },
+    servers: {
+      5: {
+        id: 5,
+        name: "albert",
+        serverPicUrl: "https://bit.ly/34lmzHc",
+        ownerId: 2
+      }, 
+     6: {
+        id: 6,
+        name: "SF March Cohort | App Academy",
+        serverPicUrl: "https://bit.ly/2QSgsH4",
+        ownerId: 1
+      }, 
+     7: {
+        id: 7,
+        name: "Anime Fans in Tech",
+        serverPicUrl: "https://bit.ly/3vql0Uf",
+        ownerId: 1
+      },
+        channels: {
+            21: {
+                id: 21,
+                name: "naps",
+                type: "Text",
+                serverId: 11,
+            },
+            22: {
+                id: 22,
+                name: "tuna",
+                type: "Text",
+                serverId: 12,
+            },
+            23: {
+                id: 23,
+                name: "wow-raids",
+                type: "Text",
+                serverId: 235,
+            },
+        },
+
+
+     
