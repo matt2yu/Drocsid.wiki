@@ -46,25 +46,103 @@
         ownerId: 1
       },
         channels: {
-            21: {
-                id: 21,
-                name: "naps",
-                type: "Text",
-                serverId: 11,
+            8: {
+                id: 8,
+                name: "valorant 10 mans",
+                secret: false
+                ownerId: 2,
+                serverId: 5
             },
-            22: {
-                id: 22,
-                name: "tuna",
-                type: "Text",
-                serverId: 12,
+            9: {
+                id: 9,
+                name: "General",
+                secret: false,
+                ownerId: 1
+                serverId: 6
             },
-            23: {
-                id: 23,
-                name: "wow-raids",
-                type: "Text",
-                serverId: 235,
+            10: {
+                id: 10,
+                name: "Anime",
+                secret: false,
+                ownerId: 3
+                serverId: 7
             },
         },
-
-
-     
+        messages: {
+            11: {
+                id: 11,
+                body: "who wants to run some 10 mans tonight @ 8pm?",
+                authorId: 3,
+                messageableId: 123,
+                messageableType: "channel",
+                createdAt: "2020-05-26"
+            },
+            12: {
+                id: 12,
+                body: "i will be hanging out in the zoom room after class if anyone wants to join me for a study sesh",
+                authorId: 1,
+                messageableId: 456,
+                messageableType: "channel",
+                createdAt: "2020-05-26"
+            },
+            13: {
+                id: 13,
+                body: "i really need a new show to binge rn, any recs?",
+                authorId: 4,
+                messageableId: 789,
+                messageableType: "channel",
+                createdAt: "2020-05-26"
+            },
+            14: {
+                id: 14,
+                body: "i can't wait for the trip this weekend!",
+                authorId: 1,
+                messageableId: 42,
+                messageableType: "direct_message",
+                createdAt: "2020-05-26"
+            },
+        },
+    direct_messages: {
+            15: {
+                id: 15,
+            },
+            16: {
+                id: 16,
+            },
+            17: {
+                id: 17,
+            },
+        },
+     memberships: {
+            18: {
+                id: 18,
+                userId: 1,
+                joinableId: 11,
+                joinableType: "server"
+            },
+            19: {
+                id: 19,
+                userId: 4,
+                joinableId: 22,
+                joinableType: "server"
+            },
+            20: {
+                id: 20,
+                userId: 3,
+                joinableId: 33,
+                joinableType: "direct_message"
+            }
+        }
+      },
+  ui: {
+    loading: true,
+    modal: "logout"
+  },
+  session: {
+    currentUserId: 1
+  },
+  errors: {
+    signup: ['The email or username you have entered is already taken', 'Password must be a minimum of 8 characters long'],
+    login: ['Login or password is invalid']
+  }
+}
