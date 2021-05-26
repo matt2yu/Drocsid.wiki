@@ -146,4 +146,4 @@
       signup: ['The email or username you have entered is already taken', 'Password must be a minimum of 8 characters long'],
       login: ['Login or password is invalid']
     }
-}```
+}
