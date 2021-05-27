@@ -51,8 +51,8 @@
 * index on `owner_id`
 * index on `server_id`
 * validates presence of `name`, `secret` `owner_id`, and `server_id`
-* belongs_to `user` (`owner_id`)
-* belongs_to `server`(`server_id`)
+* `belongs_to` user (owner_id)
+* `belongs_to` server(server_id)
 * `has_many` messages
 ## `messages`
 | column name | data type |        details        |
