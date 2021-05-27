@@ -27,6 +27,10 @@
 * `GET /api/users/:user_id/servers` - returns server sidebar (list of all servers user is a member of)
 
 ### `channels`
+* `POST /api/servers/:server_id/channels` - creates a new channel
+* `PATCH /api/channels/:id`- edits an existing channel
+* `DELETE /api/channels/:id` - deletes an existing channel
+* `GET /api/servers/:server_id/channels` - returns list of all channels
 
 ### `direct_messages`
 
