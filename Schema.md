@@ -76,9 +76,8 @@
 |      `id     `|  integer  | not null, primary key |
 |  `created_at `|  datetime |        not null       |
 |  `updated_at `|  datetime |        not null       |
-* `has_many` members (users)
-* `has_many` messages
 * `has_many` members
+* `has_many` messages
 ## `memberships`
 |  column name | data type |        details        |
 |:------------:|:---------:|:---------------------:|
