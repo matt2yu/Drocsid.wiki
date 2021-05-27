@@ -68,7 +68,7 @@
 * index on `messageable_id`
 * validates presence of `body`, `author_id`, `messageable_id`, and `messageable_type`
 * `belongs_to` user (author_id)
-* `belongs_to` channel or direct_message (messageable_id, polymorphic: true)
+* `belongs_to` channel or direct_message, messageable_id, polymorphic: true)
 ## `direct_messages`
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
