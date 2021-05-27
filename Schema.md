@@ -7,7 +7,6 @@
 |     `username    `|   string  | not null, indexed, unique, limit: 16 |
 | `password_digest `|   string  |               not null               |
 |  `session_token  `|   string  |       not null, indexed, unique      |
-| `profile_pic_url `|   string  |              allow null              |
 |    `created_at   `|  datetime |               not null               |
 |    `updated_at   `|  datetime |               not null               |
 
@@ -26,7 +25,6 @@
 |:--------------:|:---------:|:---------------------:|
 |       `id`       |  integer  | not null, primary key |
 |      `name      `|   string  |   not null, indexed|
-| `server_pic_url `|   string  |        default        |
 |    `owner_id    `|   integer| not null, indexed, foreign key |
 |   `created_at   `|   string  |        not null       |
 |   `updated_at   `|   string  |        not null       |
