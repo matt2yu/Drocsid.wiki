@@ -19,6 +19,7 @@
 * `has_many` owned_servers
 * `has_many` channels through owned_servers
 * `has_many` messages, dependent: destroy
+* `has_many` memberships
 
 ## `servers`
 |   column name  | data type |        details        |
@@ -77,6 +78,7 @@
 |  `updated_at `|  datetime |        not null       |
 * `has_many` members (users)
 * `has_many` messages
+* `has_many` members
 ## `memberships`
 |  column name | data type |        details        |
 |:------------:|:---------:|:---------------------:|
@@ -94,5 +96,4 @@
 * validates uniqueness of `user_id`, `joinable_id`, and `joinable_type`
 * `belongs_to` user (user_id)
 * `belongs_to` server
-* user `has_many` memberships
-* direct_message `has_many` members
+
