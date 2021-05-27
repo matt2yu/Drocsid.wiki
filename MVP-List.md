@@ -9,21 +9,21 @@ _Drocsid is a clone of Discord - a voice, video and text communication service u
 * Users can demo an existing account to login with full site functionality
 * Users attempting to sign up or login with invalid credentials will be displayed corresponding error messages and redirected back to the previous page
 * Users will not be able to access Drocsid's services without being logged in or using the demo account.
-### 3. Servers
+### 3. Messages
+* Users can send messages in a text channel via 'enter' key
+* Users can delete or edit their previous messages
+* Text channels will update and render new messages in channel in real time
+### 4. Servers
 * Users can create servers.
 * Users can delete servers they created.
 * Users can join, leave, and invite other users to a server.
 * Member list feature is shown on server show page.
-### 4. Channels
+### 5. Channels
 * Channel routes will be nested through a server's.
 * Channels will save their respective message history with timestamps.
 * Servers display all their channels and will have a minimum of one text channel.
 * Users will see be displayed the 'general' text channel when entering a server.
 * Users who have an admin role can create, update, and delete existing channels.
-### 5. Messages
-* Users can send messages in a text channel via 'enter' key
-* Users can delete or edit their previous messages
-* Text channels will update and render new messages in channel in real time
 ### 6. Direct Messages 
 * Users will have access to their direct messages via a home envelope icon 
 * Users can send private messages to other users
