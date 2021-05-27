@@ -33,6 +33,8 @@
 * `GET /api/servers/:server_id/channels` - returns list of all channels
 
 ### `direct_messages`
+* `POST /api/direct_messages` - creates a new direct message
+* `GET /api/users/:user_id/direct_messages` - returns all direct messages current user is a part of
 
 ### `memberships`
 * `POST /api/servers/:server_id/memberships` - adds current user as a member of the current server
