@@ -20,7 +20,21 @@
 * `has_many` channels through owned_servers
 * `has_many` messages, dependent: destroy
 * `has_many` memberships
-
+## `messages`
+| column name | data type |        details        |
+|:-----------:|:---------:|:---------------------:|
+|      `id     `|  integer  | not null, primary key |
+|     `body    `|   string  |        not null       |
+|  `author_id `|  boolean  |   not null, indexed   |
+| `messageable_id` | integer   | not null, indexed     |
+| `messageable_type` | integer   | not null        |
+|  `created_at `|  datetime |        not null       |
+| `updated_at` |  datetime |        not null       |
+* index on `author_id`
+* index on `messageable_id`
+* validates presence of `body`, `author_id`, `messageable_id`, and `messageable_type`
+* `belongs_to` user (author_id)
+* `belongs_to` channel or direct_message, messageable_id, polymorphic: true)
 ## `servers`
 |   column name  | data type |        details        |
 |:--------------:|:---------:|:---------------------:|
@@ -55,21 +69,7 @@
 * `belongs_to` user (owner_id)
 * `belongs_to` server(server_id)
 * `has_many` messages
-## `messages`
-| column name | data type |        details        |
-|:-----------:|:---------:|:---------------------:|
-|      `id     `|  integer  | not null, primary key |
-|     `body    `|   string  |        not null       |
-|  `author_id `|  boolean  |   not null, indexed   |
-| `messageable_id` | integer   | not null, indexed     |
-| `messageable_type` | integer   | not null        |
-|  `created_at `|  datetime |        not null       |
-| `updated_at` |  datetime |        not null       |
-* index on `author_id`
-* index on `messageable_id`
-* validates presence of `body`, `author_id`, `messageable_id`, and `messageable_type`
-* `belongs_to` user (author_id)
-* `belongs_to` channel or direct_message, messageable_id, polymorphic: true)
+
 ## `direct_messages`
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
