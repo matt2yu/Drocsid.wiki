@@ -3,24 +3,24 @@
     -   `ChannelSidebar`
         -   `ChannelIndex`
             -   `ChannelIndexItem`
-    -   `MainChatArea`
+    -   `ChannelChat`
         -   `MessageIndex`
         -   `MessageForm`
     -   `ServerMemberSidebar`
         -   `UsersIndex`
             -   `UsersIndexItem`
--   `/direct_messages/:dm_id`
-    -   `DMSidebar`
-    -   `MainChatArea`
+-   `/direct_messages/:direct_message_id`
+    -   `DirectMessageSidebar`
+    -   `DirectMessageChat`
         -   `MessageIndex`
         -   `MessageForm`
--   `/users/:user_id`
+-   `/users/:id`
     -   `UserInfo`
-    -   `EditUserForm`
+    -   `EditUserInfo`
     -   `LogOutButton`
 ## current user not logged in:
 -   `/`
-    -   `SplashContent`
+    -   `SplashPage (user login or signup)`
     -   `LogInButton`
     -   `SignUpButton`
 -   `/login`
