@@ -1,0 +1,29 @@
+## current user logged in:
+-   `/server/:server_id/channel/:channel_id`
+    -   `ChannelSidebar`
+        -   `ChannelIndex`
+            -   `ChannelIndexItem`
+    -   `MainChatArea`
+        -   `MessageIndex`
+        -   `MessageForm`
+    -   `ServerMemberSidebar`
+        -   `UsersIndex`
+            -   `UsersIndexItem`
+-   `/direct_messages/:dm_id`
+    -   `DMSidebar`
+    -   `MainChatArea`
+        -   `MessageIndex`
+        -   `MessageForm`
+-   `/users/:user_id`
+    -   `UserInfo`
+    -   `EditUserForm`
+    -   `LogOutButton`
+## current user not logged in:
+-   `/`
+    -   `SplashContent`
+    -   `LogInButton`
+    -   `SignUpButton`
+-   `/login`
+    -   `LogInForm`
+-   `/signup`
+    -   `SignUpForm`
