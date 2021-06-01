@@ -1,5 +1,5 @@
 ## current user logged in:
--   `/server/:server_id/channel/:channel_id`
+-   `/server/:serverId/channel/:channelId`
     -   `ChannelSidebar`
         -   `ChannelIndex`
             -   `ChannelIndexItem`
@@ -9,7 +9,7 @@
     -   `ServerMemberSidebar`
         -   `UsersIndex`
             -   `UsersIndexItem`
--   `/direct_messages/:direct_message_id`
+-   `/directMessage/:directMessageId`
     -   `DirectMessageSidebar`
     -   `DirectMessageChat`
         -   `MessageIndex`
