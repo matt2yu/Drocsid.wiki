@@ -2,7 +2,7 @@ _Drocsid is a clone of Discord - a voice, video and text communication service u
 
 # MVP List
 ### 1. Hosting on Heroku (0.5 days)
-### 2. User Authentication (2 day)
+### 2. User Authentication (2 days)
 * Landing page (root route url) will render differently for logged in vs logged out users.
 * User can sign up to create a new account and login or logout of an existing account.
 * Users can upload a profile picture (optional)
